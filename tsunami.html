@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>צונאמי</title>
+<link rel="stylesheet" href="src/ui/shell.css">
+</head>
+<body>
+<noscript>הדפדפן אינו תומך בתצוגה תלת־ממדית. נסו דפדפן עדכני.</noscript>
+<script type="module">
+import { tsunami } from './src/texts.js';
+import { startPage } from './src/ui/shell.js';
+import { createScene, startEarly, SAFETY_FROM } from './src/scenes/tsunami.js';
+import { noticeSlot } from './src/ui/notice.js';
+
+startPage({
+  texts: tsunami,
+  still: 'assets/still/tsunami.jpg',
+  cases: [{ id: 'tsunami', label: tsunami.title, create: createScene, early: startEarly, texts: tsunami.tsunami }],
+  views: [{ name: 'coast', label: tsunami.viewCoast }],
+  ...noticeSlot(tsunami.safety, SAFETY_FROM),
+});
+</script>
+</body>
+</html>

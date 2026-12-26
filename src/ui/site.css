@@ -1,0 +1,29 @@
+/* start page and error page */
+@font-face { font-family: 'Assistant'; src: url('fonts/assistant-hebrew-wght-normal.woff2') format('woff2'); font-weight: 200 800; font-display: swap; unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F; }
+@font-face { font-family: 'Assistant'; src: url('fonts/assistant-latin-wght-normal.woff2') format('woff2'); font-weight: 200 800; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+2212; }
+:root { --ink: #1d2730; --soft: #4d5b67; --line: #cfd8df; --paper: #f3f6f8; --accent: #0d5c7d; --focus: #b45309; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 400 17px/1.5 'Assistant', system-ui, 'Segoe UI', Arial, sans-serif; color: var(--ink); background: var(--paper); }
+a { color: var(--accent); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.wrap { max-width: 1320px; margin-inline: auto; padding-inline: clamp(16px, 3vw, 40px); }
+header { padding-block: clamp(20px, 3.4vw, 40px) clamp(14px, 2vw, 24px); display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 28px; }
+h1 { margin: 0; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.1; font-weight: 800; letter-spacing: -.01em; }
+.lead { margin: 0; color: var(--soft); font-size: clamp(17px, 1.5vw, 20px); max-width: 78ch; text-wrap: pretty; }
+.sims { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 2.6vw, 36px); }
+.sim { position: relative; display: flex; flex-direction: column; }
+.sim img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-radius: 6px; background: #c9d6df; }
+@media (hover: hover) { .sim img { transition: filter .2s; } .sim:hover img { filter: brightness(1.06); } .sim:hover h2 a { text-decoration: underline; } }
+.sim h2 { margin: 12px 0 0; font-size: 24px; line-height: 1.25; font-weight: 700; } .sim h2 a { color: inherit; text-decoration: none; }
+.sim h2 a::after { content: ''; position: absolute; inset: 0; border-radius: 6px; }                      /* the whole card opens the simulation */
+.sim p { margin: 2px 0 0; color: var(--soft); }
+.more { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 0 18px; margin: 4px 0 0; padding: 0; list-style: none; font-size: 16px; width: fit-content; }
+.more a { display: inline-block; padding-block: 5px; }
+[data-films] h2 { margin: clamp(28px, 4vw, 48px) 0 0; font-size: 22px; font-weight: 700; }
+footer { margin-top: clamp(28px, 4vw, 52px); border-top: 1px solid var(--line); padding-block: 16px 28px; color: var(--soft); font-size: 14px; } footer p { margin: 0 0 4px; }
+.lost { min-height: 78dvh; display: grid; align-content: center; justify-items: start; gap: 10px; } .lost p { margin: 0; color: var(--soft); font-size: 19px; }
+.home { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; margin-top: 12px; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+/* the comparison has no picture: a strip across the grid */
+.wide { grid-column: 1 / -1; padding: 18px 22px; border-radius: 6px; background: #e1eaf0; } .wide h2 { margin: 0; }
+@media (max-width: 760px) { .sims { grid-template-columns: 1fr; } .sim h2 { font-size: 22px; } .more a { padding-block: 10px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

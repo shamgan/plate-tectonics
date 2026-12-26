@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-text="site.notFoundTitle">הדף לא נמצא</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="src/ui/site.css">
+</head>
+<body>
+<main class="wrap lost">
+  <h1 data-text="site.notFoundTitle"></h1>
+  <p data-text="site.notFoundText"></p>
+  <a class="home" id="home" href="index.html" data-text="site.home"></a>
+</main>
+<script>
+// The error page can be shown at any address, also in a folder that does not exist, so the way home is worked out from the address:
+// on GitHub Pages the site lives in the first folder of the path, elsewhere at the top.
+if (location.protocol.startsWith('http')) document.getElementById('home').href = /\.github\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/';
+</script>
+<script type="module" src="src/ui/site.js"></script>
+</body>
+</html>

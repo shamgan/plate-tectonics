@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הפחתה והתקרבות: איי מריאנה</title>
+<link rel="stylesheet" href="src/ui/shell.css">
+</head>
+<body>
+<noscript>הדפדפן אינו תומך בתצוגה תלת־ממדית. נסו דפדפן עדכני.</noscript>
+<script type="module">
+import { convergence } from './src/texts.js';
+import { startPage } from './src/ui/shell.js';
+import { createScene } from './src/scenes/mariana.js';
+
+startPage({
+  texts: { ...convergence, ...convergence.single.mariana },
+  still: 'assets/still/mariana.jpg',
+  cases: [{ id: 'mariana', label: convergence.cases.mariana, create: createScene, texts: convergence.mariana }],
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תנועת הפחתה והתקרבות</title>
+<link rel="stylesheet" href="src/ui/shell.css">
+</head>
+<body>
+<noscript>הדפדפן אינו תומך בתצוגה תלת־ממדית. נסו דפדפן עדכני.</noscript>
+<script type="module">
+import { convergence } from './src/texts.js';
+import { startPage } from './src/ui/shell.js';
+import { createScene as andes } from './src/scenes/andes.js';
+import { createScene as himalaya } from './src/scenes/himalaya.js';
+import { createScene as mariana } from './src/scenes/mariana.js';
+
+startPage({
+  texts: convergence,
+  still: 'assets/still/convergence.jpg',
+  cases: [
+    { id: 'andes', label: convergence.cases.andes, create: andes, texts: convergence.andes },
+    { id: 'mariana', label: convergence.cases.mariana, create: mariana, texts: convergence.mariana },
+    { id: 'himalaya', label: convergence.cases.himalaya, create: himalaya, texts: convergence.himalaya },
+  ],
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-text="site.title">לוחות בתנועה</title>
+<meta name="description" content="הדמיות תלת־ממדיות בעברית של תנועת הלוחות הטקטוניים ושל צונאמי, לשיעורי גאוגרפיה.">
+<link rel="stylesheet" href="src/ui/site.css">
+</head>
+<body>
+<header class="wrap">
+  <h1 data-text="site.title"></h1>
+  <p class="lead" data-text="site.lead"></p>
+</header>
+<main class="wrap">
+  <!-- tools/build.mjs leaves out every item whose page, case or film does not exist yet -->
+  <ul class="sims">
+    <li class="sim" data-page="opening.html">
+      <img src="assets/still/opening.jpg" alt="" width="1280" height="720">
+      <h2><a href="opening.html?home" data-text="opening.title"></a></h2>
+      <p data-text="opening.question"></p>
+    </li>
+    <li class="sim" data-page="andes.html">
+      <img src="assets/still/andes.jpg" alt="" width="1280" height="720">
+      <h2><a href="andes.html?home" data-text="convergence.single.andes.title"></a></h2>
+      <p data-text="convergence.single.andes.question"></p>
+    </li>
+    <li class="sim" data-page="mariana.html">
+      <img src="assets/still/mariana.jpg" alt="" width="1280" height="720">
+      <h2><a href="mariana.html?home" data-text="convergence.single.mariana.title"></a></h2>
+      <p data-text="convergence.single.mariana.question"></p>
+    </li>
+    <li class="sim" data-page="himalaya.html">
+      <img src="assets/still/himalaya.jpg" alt="" width="1280" height="720">
+      <h2><a href="himalaya.html?home" data-text="convergence.single.himalaya.title"></a></h2>
+      <p data-text="convergence.single.himalaya.question"></p>
+    </li>
+    <li class="sim wide" data-page="convergence.html">
+      <h2><a href="convergence.html?home" data-text="site.compare"></a></h2>
+      <p data-text="convergence.question"></p>
+    </li>
+    <li class="sim" data-page="sliding.html">
+      <img src="assets/still/sliding.jpg" alt="" width="1280" height="720">
+      <h2><a href="sliding.html?home" data-text="sliding.title"></a></h2>
+      <p data-text="sliding.question"></p>
+    </li>
+    <li class="sim" data-page="tsunami.html">
+      <img src="assets/still/tsunami.jpg" alt="" width="1280" height="720">
+      <h2><a href="tsunami.html?home" data-text="tsunami.title"></a></h2>
+      <p data-text="tsunami.question"></p>
+    </li>
+  </ul>
+  <section class="films" data-films>
+    <h2 data-text="site.films"></h2>
+    <ul class="more">
+      <li data-film="opening"><a href="films/opening.mp4" data-text="opening.title"></a></li>
+      <li data-film="andes"><a href="films/andes.mp4" data-text="convergence.cases.andes"></a></li>
+      <li data-film="mariana"><a href="films/mariana.mp4" data-text="convergence.cases.mariana"></a></li>
+      <li data-film="himalaya"><a href="films/himalaya.mp4" data-text="convergence.cases.himalaya"></a></li>
+      <li data-film="sliding"><a href="films/sliding.mp4" data-text="sliding.title"></a></li>
+      <li data-film="tsunami"><a href="films/tsunami.mp4" data-text="tsunami.title"></a></li>
+    </ul>
+  </section>
+</main>
+<footer class="wrap">
+  <p data-text="shared.credit"></p>
+  <p data-text="shared.creditsText"></p>
+</footer>
+<script>
+// #fps (the read-out for tests) goes along to the simulations
+if (/\bfps\b/.test(location.hash)) for (const a of document.querySelectorAll('.sims a')) a.setAttribute('href', a.getAttribute('href') + '#fps');
+</script>
+<script type="module" src="src/ui/site.js"></script>
+</body>
+</html>

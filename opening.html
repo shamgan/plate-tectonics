@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תנועת פתיחה והתרחקות</title>
+<link rel="stylesheet" href="src/ui/shell.css">
+</head>
+<body>
+<noscript>הדפדפן אינו תומך בתצוגה תלת־ממדית. נסו דפדפן עדכני.</noscript>
+<script type="module">
+import { opening } from './src/texts.js';
+import { startPage } from './src/ui/shell.js';
+import { ageControls } from './src/ui/age.js';
+import { createScene } from './src/scenes/opening.js';
+
+startPage({
+  texts: opening,
+  still: 'assets/still/opening.jpg',
+  cases: [{ id: 'opening', label: opening.title, create: createScene, texts: opening.opening }],
+  views: [{ name: 'rift', label: opening.viewRift }],
+  ...ageControls(opening),
+});
+</script>
+</body>
+</html>

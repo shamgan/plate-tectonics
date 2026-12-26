@@ -1,0 +1,20 @@
+# לוחות בתנועה (Plates in Motion)
+
+> Interactive 3-D simulations in Hebrew about plate tectonics, made for Israeli middle-school geography (grade 8) and for teachers' professional development. Each page is one self-contained HTML file, free to open, without sign-in, tracking or forms. Author: Nadav Shemgar (נדב שמגר).
+
+Every simulation asks a question first, opens paused, and shows a cut-out block of the Earth in which rock is carried by its plate. Heights, thicknesses and time are not to scale; millions of years are shown in seconds (minutes and hours in the tsunami page).
+
+## Simulations
+
+- [תנועת פתיחה והתרחקות](opening.html): Two plates move apart at a mid-ocean ridge (example: Mid-Atlantic Ridge). New sea floor forms at the axis and moves away on both sides; rock ages are shown.
+- [תנועת הפחתה והתקרבות](convergence.html): Two plates move toward each other. All three kinds of meeting on one page, for comparison.
+- [הפחתה והתקרבות: האנדים](andes.html): Oceanic and continental plate. Trench, sinking plate, melt above it, volcanoes and a coastal mountain range.
+- [הפחתה והתקרבות: איי מריאנה](mariana.html): Oceanic and oceanic plate. The older, denser plate sinks; a deep trench and a chain of volcanic islands form.
+- [הפחתה והתקרבות: ההימלאיה](himalaya.html): Continental and continental plate. Neither sinks; the crust folds and thickens into a high range and a plateau.
+- [תנועת החלקה (תזוזה אופקית)](sliding.html): Two plates slide past each other (example: Dead Sea fault). Rock bends slowly, then slips suddenly in an earthquake.
+- [צונאמי](tsunami.html): An undersea earthquake lifts the sea floor; waves travel to a coast. Safety note on the page: the sea does not withdraw before every tsunami; a strong earthquake near the coast is reason enough to evacuate at once.
+
+## Notes
+
+- Language: Hebrew, right to left. Works on phones, laptops and projectors in a browser with WebGL2.
+- Site: https://shamgan.github.io/plate-tectonics/ . Every page also opens without the ending, for example https://shamgan.github.io/plate-tectonics/andes
