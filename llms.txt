@@ -8,9 +8,9 @@ Every simulation asks a question first, opens paused, and shows a cut-out block 
 
 - [תנועת פתיחה והתרחקות](opening.html): Two plates move apart at a mid-ocean ridge (example: Mid-Atlantic Ridge). New sea floor forms at the axis and moves away on both sides; rock ages are shown.
 - [תנועת הפחתה והתקרבות](convergence.html): Two plates move toward each other. All three kinds of meeting on one page, for comparison.
-- [הפחתה והתקרבות: האנדים](andes.html): Oceanic and continental plate. Trench, sinking plate, melt above it, volcanoes and a coastal mountain range.
+- [הפחתה והתקרבות: האנדים](andes.html): An oceanic plate and the continental lithosphere of a mixed plate. Trench, sinking plate, melt above it, volcanoes and a coastal mountain range.
 - [הפחתה והתקרבות: איי מריאנה](mariana.html): Oceanic and oceanic plate. The older, denser plate sinks; a deep trench and a chain of volcanic islands form.
-- [הפחתה והתקרבות: ההימלאיה](himalaya.html): Continental and continental plate. Neither sinks; the crust folds and thickens into a high range and a plateau.
+- [הפחתה והתקרבות: ההימלאיה](himalaya.html): Two mixed plates meet with their continental lithosphere. Neither sinks; the crust folds and thickens into a high range and a plateau.
 - [תנועת החלקה (תזוזה אופקית)](sliding.html): Two plates slide past each other (example: Dead Sea fault). Rock bends slowly, then slips suddenly in an earthquake.
 - [צונאמי](tsunami.html): An undersea earthquake lifts the sea floor; waves travel to a coast. Safety note on the page: the sea does not withdraw before every tsunami; a strong earthquake near the coast is reason enough to evacuate at once.
 

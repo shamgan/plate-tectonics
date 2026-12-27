@@ -11,11 +11,11 @@
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://shamgan.github.io/plate-tectonics/opening"><img src="assets/still/opening.jpg" alt="תנועת פתיחה והתרחקות"></a><br><b><a href="https://shamgan.github.io/plate-tectonics/opening">תנועת פתיחה והתרחקות</a></b><br>מה יקרה בקרקעית האוקיינוס שבין שני הלוחות?</td>
-<td width="50%" valign="top"><a href="https://shamgan.github.io/plate-tectonics/andes"><img src="assets/still/andes.jpg" alt="הפחתה והתקרבות: האנדים"></a><br><b><a href="https://shamgan.github.io/plate-tectonics/andes">הפחתה והתקרבות: האנדים</a></b><br>מה קורה כשלוח אוקייני ולוח יבשתי נעים זה אל זה?</td>
+<td width="50%" valign="top"><a href="https://shamgan.github.io/plate-tectonics/andes"><img src="assets/still/andes.jpg" alt="הפחתה והתקרבות: האנדים"></a><br><b><a href="https://shamgan.github.io/plate-tectonics/andes">הפחתה והתקרבות: האנדים</a></b><br>מה קורה כשלוח אוקייני וליתוספרה יבשתית של לוח מעורב נעים זה אל זה?</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://shamgan.github.io/plate-tectonics/mariana"><img src="assets/still/mariana.jpg" alt="הפחתה והתקרבות: איי מריאנה"></a><br><b><a href="https://shamgan.github.io/plate-tectonics/mariana">הפחתה והתקרבות: איי מריאנה</a></b><br>מה קורה כששני לוחות אוקייניים נעים זה אל זה?</td>
-<td width="50%" valign="top"><a href="https://shamgan.github.io/plate-tectonics/himalaya"><img src="assets/still/himalaya.jpg" alt="הפחתה והתקרבות: ההימלאיה"></a><br><b><a href="https://shamgan.github.io/plate-tectonics/himalaya">הפחתה והתקרבות: ההימלאיה</a></b><br>מה קורה כששני לוחות יבשתיים נעים זה אל זה?</td>
+<td width="50%" valign="top"><a href="https://shamgan.github.io/plate-tectonics/himalaya"><img src="assets/still/himalaya.jpg" alt="הפחתה והתקרבות: ההימלאיה"></a><br><b><a href="https://shamgan.github.io/plate-tectonics/himalaya">הפחתה והתקרבות: ההימלאיה</a></b><br>מה קורה כששני לוחות מעורבים נפגשים בליתוספרה היבשתית שלהם?</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://shamgan.github.io/plate-tectonics/sliding"><img src="assets/still/sliding.jpg" alt="תנועת החלקה (תזוזה אופקית)"></a><br><b><a href="https://shamgan.github.io/plate-tectonics/sliding">תנועת החלקה (תזוזה אופקית)</a></b><br>מה יקרה לסלעים?</td>
